@@ -1,0 +1,6 @@
+# rustfmt.toml
+max_width = 100
+tab_spaces = 4
+chain_width = 80
+use_field_init_shorthand = true
+reorder_imports = true
